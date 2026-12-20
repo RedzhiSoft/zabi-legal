@@ -1,67 +1,65 @@
-# User Agreement for Zabi
+# Условия за ползване – Зъби / User Agreement – Zabi
 
-**Last updated: September 29, 2026**
+Дата на актуализация / Last updated: 20.12.2026
 
-## 1. Introduction
+## Български
 
-This User Agreement applies to the Android application Zabi ("Зъби").
+### 1. Обхват и разработчик
 
-Zabi is a personal reminder application designed to help users maintain a regular tooth-brushing routine and manage related reminders.
+Настоящите условия се отнасят до приложението „Зъби“ (Zabi) за Android, разработено от независимия разработчик RedzhiSoft.
 
-By using the application, the user agrees to the terms described below.
+### 2. Функции
 
-## 2. Application Functions
+Приложението предлага седмичен график за миене на зъбите, сутрешни и вечерни напомняния, повторни напомняния, лична история и статистика, както и напомняния за посещения при зъболекар. Потребителят сам определя настройките и въвежда информацията за посещенията.
 
-Zabi may provide functions including:
+### 3. Разрешения и надеждност
 
-- morning and evening tooth-brushing reminders;
-- personal brushing history;
-- dentist appointment reminders;
-- configurable reminder times and delays;
-- optional integration with Huawei Health Service Kit for sleep-based morning reminders.
+Работата на напомнянията зависи от настройките на телефона, разрешенията за известия и точни аларми, системните ограничения на батерията и версията на Android. Възможно е известията да бъдат забавени или пропуснати. Проверявайте датите и часовете на важните си посещения независимо от приложението.
 
-Features may be changed, added, or removed as the application is developed.
+### 4. Предназначение
 
-## 3. Huawei Health Integration
+Приложението е помощно средство за лична организация, а не медицинско изделие. То не поставя диагнози, не предписва лечение и не предоставя професионални медицински или стоматологични съвети. При здравословни въпроси се обръщайте към квалифициран специалист. Не разчитайте на приложението при спешни ситуации.
 
-With the user's explicit authorization, Zabi may obtain read-only access to sleep data through Huawei Health Service Kit.
+### 5. Поверителност
 
-Sleep information is used only to determine when the user's sleep period has ended so that the application can schedule a morning tooth-brushing reminder after the delay selected by the user.
+Обработването, съхраняването и изтриването на информация са описани в [Политиката за поверителност](privacy-policy.md).
 
-Authorization is optional. The user may deny or revoke access to Huawei Health data.
+### 6. Актуализации и потребителски права
 
-Zabi does not modify or delete Huawei Health data.
+Възможно е функциите да бъдат подобрявани, добавяни или променяни с нови версии. Настоящите условия не ограничават правата ви по приложимото законодателство, включително задължителните права на потребителите.
 
-## 4. User Control and Permissions
+### 7. Контакт
 
-The user is responsible for selecting reminder settings and granting or denying permissions requested by the application.
+За въпроси и техническа поддръжка: [redzhisoft@gmail.com](mailto:redzhisoft@gmail.com).
 
-Some features may not function when the permissions required for those features are disabled.
+---
 
-## 5. Medical Disclaimer
+## English
 
-Zabi is not a medical device and does not provide medical or dental diagnosis, treatment, or professional medical advice.
+### 1. Scope and developer
 
-Reminders and information provided by the application are intended only as personal organizational aids.
+These terms apply to the Zabi (“Зъби”) Android app, developed by the independent developer RedzhiSoft.
 
-Users should consult an appropriate healthcare professional regarding medical or dental concerns.
+### 2. Functions
 
-## 6. Availability
+The app offers weekly brushing schedules, morning and evening reminders, repeat reminders, personal history and statistics, and dental appointment reminders. Users select their own settings and enter their own appointment information.
 
-The developer does not guarantee that reminders, notifications, Huawei Health integration, or other functions will operate without interruption or error on every device.
+### 3. Permissions and reliability
 
-Users should not rely on Zabi for emergency, medical, or safety-critical purposes.
+Reminders depend on device settings, notification and exact alarm permissions, system battery restrictions and Android version. Notifications may be delayed or missed. Independently verify the dates and times of important appointments.
 
-## 7. Privacy
+### 4. Intended purpose
 
-The application's handling of personal and health-related information is described in the Zabi Privacy Policy published alongside this User Agreement.
+The app is a personal organization aid, not a medical device. It does not diagnose conditions, prescribe treatments or provide professional medical or dental advice. Consult a qualified healthcare professional about health concerns. Do not rely on the app in emergencies.
 
-## 8. Changes to This Agreement
+### 5. Privacy
 
-This User Agreement may be updated when the application's functionality or services change.
+Data processing, storage and deletion are described in the [Privacy Policy](privacy-policy.md).
 
-The latest version will be published on this page.
+### 6. Updates and consumer rights
 
-## 9. Contact
+Features may be improved, added or changed in new versions. These terms do not limit your rights under applicable law, including mandatory consumer protections.
 
-For questions regarding this User Agreement or the Zabi application, users may contact the developer through the GitHub repository where this User Agreement is published.
+### 7. Contact
+
+For inquiries and technical support: [redzhisoft@gmail.com](mailto:redzhisoft@gmail.com).
