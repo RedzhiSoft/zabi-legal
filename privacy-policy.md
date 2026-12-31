@@ -1,6 +1,6 @@
 # Политика за поверителност – Зъби / Privacy Policy – Zabi
 
-Дата на актуализация / Last updated: 20.12.2026
+Дата на актуализация / Last updated: 31.12.2026
 
 ## Български
 
@@ -29,15 +29,27 @@
 
 Известията могат да показват информация за посещенията и да бъдат отразени на сдвоено устройство според системните настройки. Можете да ограничите показването им на заключения екран от настройките на Android.
 
+Известията за посещения при зъболекар използват частна видимост и общ текст за заключения екран. Действителното показване на съдържанието зависи от системните настройки на устройството.
+
 ### 4. Разрешения
 
 Приложението използва Android разрешения за известия, вибрация, планиране на точни аларми и възстановяване на графика след рестартиране. Можете да контролирате известията, точните аларми и ограниченията на батерията чрез настройките на устройството. При отказ или отнемане на разрешение напомнянията може да се забавят или да не се покажат.
 
 ### 5. Срок на съхранение и изтриване
 
-Локалните записи се пазят, докато не ги изтриете или не изчистите данните на приложението. Можете да изтривате предстоящи посещения от приложението. За изтриване на всички локални записи и настройки отворете Настройки на Android → Приложения → Зъби → Съхранение → Изчистване на данните. Деинсталирането също премахва локалното пространство на приложението.
+Локалните записи се съхраняват до тяхното изтриване от потребителя.
 
-Възстановяването от съществуващо системно резервно копие може да възстанови данни; управлявайте или изтрийте такива копия от настройките на съответната услуга. RedzhiSoft не разполага със сървърно копие на записите ви.
+Можете да изтривате както предстоящи, така и минали посещения при зъболекар.
+
+За изтриване на всички локални записи, история, статистика, графици и настройки използвайте:
+
+Настройки → За приложението → Изтриване на всички данни.
+
+Изтриването изисква потвърждение от потребителя и отменя планираните напомняния.
+
+Можете също да изчистите данните чрез системните настройки на Android или да деинсталирате приложението.
+
+Тези действия не премахват съществуващи външни резервни копия или системни разрешения. Резервните копия се управляват отделно чрез съответната услуга. RedzhiSoft не съхранява сървърни копия на записите.
 
 ### 6. Връзка с разработчика
 
@@ -80,15 +92,27 @@ Android system backup and restore are enabled. Depending on your device and sett
 
 Notifications may display appointment information and may be mirrored to a paired device according to system settings. You can restrict lock-screen notification content in Android settings.
 
+Dental appointment notifications use private visibility and generic lock-screen text. The actual visibility of notification content depends on the device's system settings.
+
 ### 4. Permissions
 
 The app uses Android permissions for notifications, vibration, exact alarm scheduling and restoring scheduled reminders after a restart. You can control notifications, exact alarms and battery restrictions in device settings. Denying or revoking permissions may cause reminders to be delayed or not displayed.
 
 ### 5. Retention and deletion
 
-Local records are retained until you delete them or clear the app's data. Upcoming appointments can be deleted within the app. To remove all local records and settings, use Android Settings → Apps → Zabi → Storage → Clear data. Uninstalling the app also removes its local data area.
+Local records are retained until deleted by the user.
 
-Restoring an existing system backup may restore data; manage or delete such backups using your backup service's settings. RedzhiSoft holds no server-side copy of your records.
+Users can delete both upcoming and past dental appointments.
+
+To delete all local records, history, statistics, schedules and settings, use:
+
+Settings → About → Delete all data.
+
+Deletion requires user confirmation and cancels scheduled reminders.
+
+Users may also clear application data through Android settings or uninstall the application.
+
+These actions do not remove existing external backups or system permissions. Backups must be managed separately through the relevant backup service. RedzhiSoft does not retain server-side copies of user records.
 
 ### 6. Developer correspondence
 
